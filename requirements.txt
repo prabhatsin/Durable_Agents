@@ -1,0 +1,4 @@
+google-genai
+faker
+python-dotenv
+pydantic
